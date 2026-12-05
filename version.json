@@ -1,10 +1,10 @@
 {
-  "version": "2.0.2",
-  "download_url": "https://gitee.com/GameTogether1/game-together-release/releases/download/v2.0.2/GameTogether_v2.0.2.zip",
+  "version": "2.0.3",
+  "download_url": "https://gitee.com/GameTogether1/game-together-release/releases/download/v2.0.3/GameTogether_v2.0.3.zip",
   "download_mirrors": [
-    "https://ghproxy.net/https://github.com/GameTogether1/Software/releases/download/v2.0.2/GameTogether_v2.0.2.zip",
-    "https://gh-proxy.com/https://github.com/GameTogether1/Software/releases/download/2.0.2/GameTogether_v2.0.2.zip"
+    "https://ghproxy.net/https://github.com/GameTogether1/Software/releases/download/v2.0.3/GameTogether_v2.0.3.zip",
+    "https://gh-proxy.com/https://github.com/GameTogether1/Software/releases/download/v2.0.3/GameTogether_v2.0.3.zip"
   ],
-  "release_notes": "每周常规更新",
+  "release_notes": "1. 新增多盘符本地游戏自动扫描、版本号读取与精细化前置体检；2. 解除「更多MOD」资源站限制，恢复一键导入；3. 升级 GTA5 增强版与中文分包/scripts 脚本适配；4. 彻底优化启动与开关 MOD 速度、修复任务栏图标显示。",
   "force": false
 }
