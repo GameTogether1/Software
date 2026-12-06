@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.1257",
-  "updatedAt": "2026-12-05 12:57:34",
+  "version": "2026-12-06.1302",
+  "updatedAt": "2026-12-06 13:02:08",
   "files": {
     "game.txt": "https://gitee.com/GameTogether1/game-together-release/raw/master/data/game.txt",
     "switch_games.json": "https://gitee.com/GameTogether1/game-together-release/raw/master/data/switch_games.json",
