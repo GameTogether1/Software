@@ -1,10 +1,11 @@
 {
-  "version": "2026-12-06.1302",
-  "updatedAt": "2026-12-06 13:02:08",
+  "version": "2026-12-09.0336",
+  "updatedAt": "2026-12-09 03:36:58",
   "files": {
     "game.txt": "https://gitee.com/GameTogether1/game-together-release/raw/master/data/game.txt",
     "switch_games.json": "https://gitee.com/GameTogether1/game-together-release/raw/master/data/switch_games.json",
     "game.json": "https://gitee.com/GameTogether1/game-together-release/raw/master/data/game.json",
-    "announcements.json": "https://gitee.com/GameTogether1/game-together-release/raw/master/data/announcements.json"
+    "announcements.json": "https://gitee.com/GameTogether1/game-together-release/raw/master/data/announcements.json",
+    "handheld_games.json": "https://gitee.com/GameTogether1/game-together-release/raw/master/data/handheld_games.json"
   }
 }
