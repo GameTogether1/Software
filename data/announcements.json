@@ -5,15 +5,114 @@
     "type": "pc",
     "games": [
       {
-        "id": "JXJSDPX3",
-        "name": "极限竞速：地平线3",
-        "image": "https://pic1.imgdb.cn/i/0359nuWAeNYyezhGqvGEha.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP85Wf_8uOKUJyEU0L76gdQNA1?pwd=sdk2#",
-        "quarkLink": "https://pan.quark.cn/s/12903f44d70e",
-        "description": "系列开放世界的传统，并将游戏舞台换到一个虚构的澳大利亚大陆上。",
-        "category": "竞速",
-        "size": "65GB",
-        "rating": 8.6
+        "id": "DYZBJ",
+        "name": "地渊珠宝匠",
+        "image": "https://pic1.imgdb.cn/i/035GMmbn1813z2N1PvkQ74.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VXD-VcHOVSLDbJ6uClBzMA1?pwd=v29g#",
+        "quarkLink": "https://pan.quark.cn/s/632eb13bb8bf",
+        "description": "在《地渊珠宝匠》这款经营模拟类游戏中，你将继承一家没落的珠宝店",
+        "category": "角色扮演",
+        "size": "8.19GB",
+        "rating": 8.5
+      },
+      {
+        "id": "JMTY",
+        "name": "浇灭太阳",
+        "image": "https://pic1.imgdb.cn/i/035GMrwCkkc9SYx7kQerfV.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VXopmkToHCRHGBbGdQkDsA1?pwd=6fp4#",
+        "quarkLink": "https://pan.quark.cn/s/43f3bbf5ea8a",
+        "description": "一款合作增量游戏，工作只有一项，而且相当离谱：扑灭一颗恒星。",
+        "category": "模拟",
+        "size": "1.53GB",
+        "rating": 8.5
+      },
+      {
+        "id": "JJDJR3",
+        "name": "进击的巨人3",
+        "image": "https://pic1.imgdb.cn/i/035GMmbuceYuGbSFNGfXDs.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP94-ot1tV0v4u0mhvhO4WHeA1?pwd=xeq6#",
+        "quarkLink": "",
+        "description": "本作是《进击的巨人３》体验版，节选正式版中的部分剧情并重新编排",
+        "category": "冒险",
+        "size": "118.48GB",
+        "rating": 6.9
+      },
+      {
+        "id": "JGNSDJG",
+        "name": "酒鬼女神的酒诡",
+        "image": "https://pic1.imgdb.cn/i/035GMmcHQcrWcDSQrkv87r.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VWIxTK-nAUXZ338TthgP5A1?pwd=rdr7#",
+        "quarkLink": "https://pan.quark.cn/s/a0f3c2f51b25",
+        "description": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。",
+        "category": "冒险",
+        "size": "1.47GB",
+        "rating": 9.4
+      },
+      {
+        "id": "KORRIDOR",
+        "name": "KORRIDOR",
+        "image": "https://pic1.imgdb.cn/i/035GMmcxXrPckzpDUSX9DH.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VaL_oAFDikCLMefpnyKPkA1?pwd=9rkj#",
+        "quarkLink": "https://pan.quark.cn/s/c903c91a4d2e",
+        "description": "在这款毫不留情的闸门射击中，挡下潮水般的恶魔大军！",
+        "category": "冒险",
+        "size": "621.7MB",
+        "rating": 8.2
+      },
+      {
+        "id": "LMZX",
+        "name": "罗马之血",
+        "image": "https://pic1.imgdb.cn/i/035GMmbwlSNdDilnts3WB4.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VYaH-ZGRQEDwg-qHzzzMtA1?pwd=abkt#",
+        "quarkLink": "https://pan.quark.cn/s/910406d6c377",
+        "description": "率领罗马军团，杀穿汹涌的敌军狂潮。",
+        "category": "策略",
+        "size": "733.5MB",
+        "rating": 7.8
+      },
+      {
+        "id": "MSSQ",
+        "name": "末世神枪",
+        "image": "https://pic1.imgdb.cn/i/035GMmcYacFVdwZMZzQgFs.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VZ3z7GhzDbiqgEIEKZVNAA1?pwd=qi24#",
+        "quarkLink": "https://pan.quark.cn/s/069052fb37d3",
+        "description": "这款类魂FPS游戏，带你步入传奇美术总监维克多·安东诺夫塑造的末日西部：这片血染…",
+        "category": "角色扮演",
+        "size": "42.44GB",
+        "rating": 7.3
+      },
+      {
+        "id": "MTWY",
+        "name": "麦田瘟疫",
+        "image": "https://pic1.imgdb.cn/i/035GMmcsfYqVgRQP8Mfaai.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VZRi0GhzDbiqgEIEKZvzcA1?pwd=tbjb#",
+        "quarkLink": "https://pan.quark.cn/s/7e2aabbfe3c1",
+        "description": "在这款反向种田增量游戏中，吸干你周围一切的生命。感染所有生长之物，升级你的瘟疫，让世界枯萎，直到再无活物。",
+        "category": "模拟",
+        "size": "387.7MB",
+        "rating": 7.9
+      },
+      {
+        "id": "SB",
+        "name": "沙堡",
+        "image": "https://pic1.imgdb.cn/i/035GMmcYUb736jpbFyFQCT.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP92EniTfFVhzah3X0s3T2PmA1?pwd=kfub#",
+        "quarkLink": "",
+        "description": "沐浴在热带海岸的微温阳光下，静下心来筑起宏伟的沙堡。",
+        "category": "模拟",
+        "size": "1.6GB",
+        "rating": 9.5
+      },
+      {
+        "id": "YSDBTB",
+        "name": "遗失的比特币",
+        "image": "https://pic1.imgdb.cn/i/035GMmcbhwJ9JPR3FhTTJS.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VZpvg-j8dT8Y9Pbvo2OF8A1?pwd=tt96#",
+        "quarkLink": "https://pan.quark.cn/s/d2fcc7f2b001",
+        "description": "一款以巨型废品场为舞台的挖掘与自动化游戏。",
+        "category": "模拟",
+        "size": "711MB",
+        "rating": 8.3
       }
     ]
   },
@@ -23,137 +122,364 @@
     "type": "acg",
     "games": [
       {
-        "id": 646,
-        "titleCn": "农场传奇",
-        "titleEn": "Farm Saga",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/FS21.webp",
+        "id": 653,
+        "titleCn": "办公室荡妇",
+        "titleEn": "Office Sluts",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/OS1.webp",
         "tags": [
           "视觉小说",
           "好评",
-          "924MB"
+          "1.59GB"
         ],
         "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/FS22.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/FS23.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/FS24.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/FS25.webp"
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/OS2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/OS3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/OS4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/OS5.webp"
         ],
-        "quarkLink": "https://pan.quark.cn/s/d2a2207e421c",
-        "thunderLink": "https://pan.xunlei.com/s/VP81BfY-7-BZ1djpKlw8ill_A1?pwd=3w9k#"
+        "quarkLink": "https://pan.quark.cn/s/70f60bcb066d",
+        "thunderLink": "https://pan.xunlei.com/s/VP8LqY7iw0GFiuO6f3rJwyknA1?pwd=hf5x#"
       },
       {
-        "id": 647,
-        "titleCn": "敬虔圣女瑟蕾娜",
-        "titleEn": "Devout Saintess Selenia",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/DSS1.webp",
+        "id": 654,
+        "titleCn": "莫依卡：露出诱惑",
+        "titleEn": "Moeka: Exposure’s Temptation",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MEST1.webp",
+        "tags": [
+          "RPG",
+          "特别好评",
+          "1.39GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MEST2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MEST3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MEST4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MEST5.webp"
+        ],
+        "quarkLink": "https://pan.quark.cn/s/18b8207fe064",
+        "thunderLink": "https://pan.xunlei.com/s/VP8LysqyCcSHc3KggRUtpXIvA1?pwd=229v#"
+      },
+      {
+        "id": 655,
+        "titleCn": "XX女王计划",
+        "titleEn": "Project XX Queen",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PXQ1.webp",
+        "tags": [
+          "RPG",
+          "褒贬不一",
+          "2.11GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PXQ2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PXQ3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PXQ4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PXQ5.webp"
+        ],
+        "quarkLink": "https://pan.quark.cn/s/dfc5a94c989f",
+        "thunderLink": "https://pan.xunlei.com/s/VP8M0SruNYWsLoEKC1SinBQ5A1?pwd=4jyt#"
+      },
+      {
+        "id": 656,
+        "titleCn": "罪恶美国",
+        "titleEn": "Sinful States of America",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SSOA1.webp",
+        "tags": [
+          "视觉小说",
+          "特别好评",
+          "2.99GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SSOA2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SSOA3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SSOA4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SSOA5.webp"
+        ],
+        "quarkLink": "https://pan.quark.cn/s/71e3e28c3c2f",
+        "thunderLink": "https://pan.xunlei.com/s/VP8M9iK_RyWZIliecZRCieVkA1?pwd=fb9g#"
+      },
+      {
+        "id": 657,
+        "titleCn": "冥婚交友中心《厉鬼的恋爱指南》",
+        "titleEn": "Ghost Marriage Matchmaking",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GMM1.webp",
+        "tags": [
+          "其它",
+          "好评",
+          "3GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GMM2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GMM3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GMM4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GMM5.webp"
+        ],
+        "quarkLink": "https://pan.quark.cn/s/918a70310f6f",
+        "thunderLink": "https://pan.xunlei.com/s/VP8MC-e1FrU2NJLMpdr45Y_oA1?pwd=vkk8#"
+      },
+      {
+        "id": 658,
+        "titleCn": "乱斗少女",
+        "titleEn": "Smash Girls",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SG1.webp",
+        "tags": [
+          "RPG",
+          "特别好评",
+          "1.17GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SG2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SG3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SG4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SG5.webp"
+        ],
+        "quarkLink": "https://pan.quark.cn/s/2ab0b4f1896c",
+        "thunderLink": "https://pan.xunlei.com/s/VP8ME5f7AeL3lYL-dnOK6YuLA1?pwd=xv2c#"
+      },
+      {
+        "id": 659,
+        "titleCn": "妄想Complete",
+        "titleEn": "Mousou Complete!",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MCAAD1.webp",
+        "tags": [
+          "视觉小说",
+          "多半好评",
+          "3.9GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MCAAD2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MCAAD3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MCAAD4.webp"
+        ],
+        "quarkLink": "https://pan.quark.cn/s/6c3d313617ff",
+        "thunderLink": "https://pan.xunlei.com/s/VP8VgWDrtVuffJimyLxCAg2jA1?pwd=xwr8#"
+      },
+      {
+        "id": 660,
+        "titleCn": "Mama×Holic～魅惑的妈妈甜蜜的榨取",
+        "titleEn": "Mama×Holic ~Miwaku no Mama to Ama Ama Kankei~",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MHMNMTAAK1.webp",
+        "tags": [
+          "视觉小说",
+          "极度好评",
+          "2.8GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MHMNMTAAK2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MHMNMTAAK3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MHMNMTAAK4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MHMNMTAAK5.webp"
+        ],
+        "quarkLink": "https://pan.quark.cn/s/4af7f859f0c2",
+        "thunderLink": "https://pan.xunlei.com/s/VP8ViiiEx1U20ZYUhywQxKHaA1?pwd=74kx#"
+      },
+      {
+        "id": 661,
+        "titleCn": "哥特女孩 Rizz",
+        "titleEn": "Rizz The Goth Girl 🖤🔞",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RTGG1.webp",
         "tags": [
           "其它",
           "多半好评",
-          "507MB"
+          "257MB"
         ],
         "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/DSS2.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/DSS3.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/DSS4.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/DSS5.webp"
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RTGG2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RTGG3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RTGG4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RTGG5.webp"
         ],
-        "quarkLink": "https://pan.quark.cn/s/db73e8d35bd6",
-        "thunderLink": "https://pan.xunlei.com/s/VP81Dh5sZuesGvA6kf6GzQ3jA1?pwd=cfqg#"
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP942ghJqr8PSu6vrP2rgKmqA1?pwd=hs2j#"
       },
       {
-        "id": 648,
-        "titleCn": "被女友戴绿帽：Part 1",
-        "titleEn": "Cucked By My Girlfriend : Part 1",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CBMGP11.webp",
+        "id": 662,
+        "titleCn": "精灵守望",
+        "titleEn": "Elven Watcher",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/EW1.webp",
         "tags": [
-          "视觉小说",
+          "RPG",
           "多半好评",
-          "3.97GB"
+          "1.05GB"
         ],
         "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CBMGP12.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CBMGP13.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CBMGP14.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CBMGP15.webp"
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/EW2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/EW3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/EW4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/EW5.webp"
         ],
-        "quarkLink": "https://pan.quark.cn/s/2809c752aaf8",
-        "thunderLink": "https://pan.xunlei.com/s/VP81EtvkNfqKIntDE4Kk70eyA1?pwd=bdrt#"
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP944pEz944b90Av2HCsKwUFA1?pwd=yxer#"
       },
       {
-        "id": 649,
-        "titleCn": "交给大姐姐吧！～被宿管和上司的柔软胸部夹在中间～",
-        "titleEn": "Leave It to the Ladies! ~ Sandwiched Between My Dorm Manager and My Boss~",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LITTLSBMDMAMB1.webp",
+        "id": 663,
+        "titleCn": "天才魔女的树绳妖牧场生活",
+        "titleEn": "Genius Witch’s Roper Ranch",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GWSRR1.webp",
         "tags": [
-          "视觉小说",
+          "RPG",
           "好评",
-          "837MB"
-        ],
-        "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LITTLSBMDMAMB2.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LITTLSBMDMAMB3.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LITTLSBMDMAMB4.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LITTLSBMDMAMB5.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/3b4aef989e57",
-        "thunderLink": "https://pan.xunlei.com/s/VP81H5HnuOKUJyEU0L72sCt1A1?pwd=4c23#"
-      },
-      {
-        "id": 650,
-        "titleCn": "情欲例外：暗种",
-        "titleEn": "Sexception: The Dark Seeds",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/STDS1.webp",
-        "tags": [
-          "视觉小说",
-          "褒贬不一",
           "1.13GB"
         ],
         "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/STDS2.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/STDS3.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/STDS4.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/STDS5.webp"
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GWSRR2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GWSRR3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GWSRR4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GWSRR5.webp"
         ],
-        "quarkLink": "https://pan.quark.cn/s/a4502c4abb84",
-        "thunderLink": "https://pan.xunlei.com/s/VP81IA9llvnsogavMhhB4z0bA1?pwd=8jw6#"
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP945N0R17BMPFoirayzU-_yA1?pwd=m7tk#"
       },
       {
-        "id": 651,
-        "titleCn": "Kameko：Cosplay摄影秘语",
-        "titleEn": "Kameko: Cosplay Love Story",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KCLS1.webp",
-        "tags": [
-          "视觉小说",
-          "好评",
-          "4.14GB"
-        ],
-        "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KCLS2.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KCLS3.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KCLS4.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KCLS5.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/cb762719c62a",
-        "thunderLink": "https://pan.xunlei.com/s/VP81JK_8zJg7-KvD9I4CvLULA1?pwd=9bnx#"
-      },
-      {
-        "id": 652,
-        "titleCn": "秘密三库球俱乐部",
-        "titleEn": "Secret 3-Cushion Club",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/S3CC1.webp",
+        "id": 664,
+        "titleCn": "掠夺与战利品",
+        "titleEn": "Plunder & Booty",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PB1.webp",
         "tags": [
           "其它",
           "好评",
-          "1.48GB"
+          "689MB"
         ],
         "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/S3CC2.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/S3CC3.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/S3CC4.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/S3CC5.webp"
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PB2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PB3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PB4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PB5.webp"
         ],
-        "quarkLink": "https://pan.quark.cn/s/610c5b8a80f1",
-        "thunderLink": "https://pan.xunlei.com/s/VP81KVu3SKgkcgydS-x5cW7NA1?pwd=8p9i#"
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP946UiHxsqAerkxmSbnj_YDA1?pwd=vu6k#"
+      },
+      {
+        "id": 665,
+        "titleCn": "曹操的人妻野望",
+        "titleEn": "Cao Cao’s Ambition--A Harem of MILFs",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CCSAAHOMF1.webp",
+        "tags": [
+          "其它",
+          "特别好评",
+          "4.12GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CCSAAHOMF2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CCSAAHOMF3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CCSAAHOMF4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/CCSAAHOMF5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP9473yatV0v4u0mhvhOBKPlA1?pwd=6sii#"
+      },
+      {
+        "id": 666,
+        "titleCn": "红衣少女- 山中鬼魅的传说",
+        "titleEn": "Girl in Crimson Dress - Tales of the demons in the mountain",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GICDTOTDITM1.webp",
+        "tags": [
+          "生存",
+          "特别好评",
+          "4.06GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GICDTOTDITM2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GICDTOTDITM3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GICDTOTDITM4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GICDTOTDITM5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP948oi2MyJcOiAw4SaSjJDWA1?pwd=w7qp#"
+      },
+      {
+        "id": 667,
+        "titleCn": "不小心被妖狐辣妹包养的那件事",
+        "titleEn": "Sugar-Mommied by a Fox Babe",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SMBAFB1.webp",
+        "tags": [
+          "视觉小说",
+          "特别好评",
+          "2.65GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SMBAFB2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SMBAFB3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SMBAFB4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SMBAFB5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP94ARwSY3D1zTuT8e7j-gQVA1?pwd=3ram#"
+      },
+      {
+        "id": 668,
+        "titleCn": "柔情全中：私密课堂",
+        "titleEn": "Velvet Strike : Secret Lesson",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/VSSL1.webp",
+        "tags": [
+          "视觉小说",
+          "好评",
+          "941MB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/VSSL2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/VSSL3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/VSSL4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/VSSL5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP94BbSKORp6mik7wPVJjR49A1?pwd=et5a#"
+      },
+      {
+        "id": 669,
+        "titleCn": "地雷系少女",
+        "titleEn": "Landmine Girl",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LG1.webp",
+        "tags": [
+          "视觉小说",
+          "好评",
+          "2.01GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LG2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LG3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LG4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LG5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP94CBqKY3D1zTuT8e7j1CKzA1?pwd=ja8y#"
+      },
+      {
+        "id": 670,
+        "titleCn": "酒吧娇宠 SS～赌输就脱的淫乐游戏～",
+        "titleEn": "PUBPET SS",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PS1.webp",
+        "tags": [
+          "其它",
+          "褒贬不一",
+          "524MB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PS2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PS3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PS4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/PS5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP94Cz2OUHNvlvHFKQmlkywDA1?pwd=sfts#"
+      },
+      {
+        "id": 671,
+        "titleCn": "色批侠盗猎车",
+        "titleEn": "Gooner Theft Auto Sex",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GTAS1.webp",
+        "tags": [
+          "RPG",
+          "褒贬不一",
+          "4.26GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GTAS2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GTAS3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GTAS4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GTAS5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP94EQC7Y0NBDiFI6dxtZAdHA1?pwd=jykj#"
       }
     ]
   },
