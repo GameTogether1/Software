@@ -5,114 +5,48 @@
     "type": "pc",
     "games": [
       {
-        "id": "DYZBJ",
-        "name": "地渊珠宝匠",
-        "image": "https://pic1.imgdb.cn/i/035GMmbn1813z2N1PvkQ74.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP8VXD-VcHOVSLDbJ6uClBzMA1?pwd=v29g#",
-        "quarkLink": "https://pan.quark.cn/s/632eb13bb8bf",
-        "description": "在《地渊珠宝匠》这款经营模拟类游戏中，你将继承一家没落的珠宝店",
-        "category": "角色扮演",
-        "size": "8.19GB",
-        "rating": 8.5
-      },
-      {
-        "id": "JMTY",
-        "name": "浇灭太阳",
-        "image": "https://pic1.imgdb.cn/i/035GMrwCkkc9SYx7kQerfV.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP8VXopmkToHCRHGBbGdQkDsA1?pwd=6fp4#",
-        "quarkLink": "https://pan.quark.cn/s/43f3bbf5ea8a",
-        "description": "一款合作增量游戏，工作只有一项，而且相当离谱：扑灭一颗恒星。",
-        "category": "模拟",
-        "size": "1.53GB",
-        "rating": 8.5
-      },
-      {
-        "id": "JJDJR3",
-        "name": "进击的巨人3",
-        "image": "https://pic1.imgdb.cn/i/035GMmbuceYuGbSFNGfXDs.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP94-ot1tV0v4u0mhvhO4WHeA1?pwd=xeq6#",
+        "id": "BWJS",
+        "name": "百万僵尸",
+        "image": "https://pic1.imgdb.cn/i/035LMDRJkxcW7jyQVm0HM3.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP9lwSJSFBRHtgHjrcBxgLstA1?pwd=syr7#",
         "quarkLink": "",
-        "description": "本作是《进击的巨人３》体验版，节选正式版中的部分剧情并重新编排",
-        "category": "冒险",
-        "size": "118.48GB",
-        "rating": 6.9
-      },
-      {
-        "id": "JGNSDJG",
-        "name": "酒鬼女神的酒诡",
-        "image": "https://pic1.imgdb.cn/i/035GMmcHQcrWcDSQrkv87r.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP8VWIxTK-nAUXZ338TthgP5A1?pwd=rdr7#",
-        "quarkLink": "https://pan.quark.cn/s/a0f3c2f51b25",
-        "description": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。",
-        "category": "冒险",
-        "size": "1.47GB",
-        "rating": 9.4
-      },
-      {
-        "id": "KORRIDOR",
-        "name": "KORRIDOR",
-        "image": "https://pic1.imgdb.cn/i/035GMmcxXrPckzpDUSX9DH.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP8VaL_oAFDikCLMefpnyKPkA1?pwd=9rkj#",
-        "quarkLink": "https://pan.quark.cn/s/c903c91a4d2e",
-        "description": "在这款毫不留情的闸门射击中，挡下潮水般的恶魔大军！",
-        "category": "冒险",
-        "size": "621.7MB",
-        "rating": 8.2
-      },
-      {
-        "id": "LMZX",
-        "name": "罗马之血",
-        "image": "https://pic1.imgdb.cn/i/035GMmbwlSNdDilnts3WB4.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP8VYaH-ZGRQEDwg-qHzzzMtA1?pwd=abkt#",
-        "quarkLink": "https://pan.quark.cn/s/910406d6c377",
-        "description": "率领罗马军团，杀穿汹涌的敌军狂潮。",
-        "category": "策略",
-        "size": "733.5MB",
-        "rating": 7.8
-      },
-      {
-        "id": "MSSQ",
-        "name": "末世神枪",
-        "image": "https://pic1.imgdb.cn/i/035GMmcYacFVdwZMZzQgFs.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP8VZ3z7GhzDbiqgEIEKZVNAA1?pwd=qi24#",
-        "quarkLink": "https://pan.quark.cn/s/069052fb37d3",
-        "description": "这款类魂FPS游戏，带你步入传奇美术总监维克多·安东诺夫塑造的末日西部：这片血染…",
-        "category": "角色扮演",
-        "size": "42.44GB",
-        "rating": 7.3
-      },
-      {
-        "id": "MTWY",
-        "name": "麦田瘟疫",
-        "image": "https://pic1.imgdb.cn/i/035GMmcsfYqVgRQP8Mfaai.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP8VZRi0GhzDbiqgEIEKZvzcA1?pwd=tbjb#",
-        "quarkLink": "https://pan.quark.cn/s/7e2aabbfe3c1",
-        "description": "在这款反向种田增量游戏中，吸干你周围一切的生命。感染所有生长之物，升级你的瘟疫，让世界枯萎，直到再无活物。",
+        "description": "一整颗星球，1,000,000 只僵尸，开局只有一根木棍。",
         "category": "模拟",
-        "size": "387.7MB",
+        "size": "433MB",
         "rating": 7.9
       },
       {
-        "id": "SB",
-        "name": "沙堡",
-        "image": "https://pic1.imgdb.cn/i/035GMmcYUb736jpbFyFQCT.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP92EniTfFVhzah3X0s3T2PmA1?pwd=kfub#",
+        "id": "GALAXYUNWRITTEN",
+        "name": "Galaxy Unwritten",
+        "image": "https://pic1.imgdb.cn/i/035LMDS8RhbcpzRqAP61uG.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP9ly1S-3VJ7NQK4aSjhHNRaA1?pwd=7ric#",
         "quarkLink": "",
-        "description": "沐浴在热带海岸的微温阳光下，静下心来筑起宏伟的沙堡。",
-        "category": "模拟",
-        "size": "1.6GB",
-        "rating": 9.5
+        "description": "在这款单人太空沙盒游戏中驾驶自己的飞船。",
+        "category": "策略",
+        "size": "59.74GB",
+        "rating": 7.3
       },
       {
-        "id": "YSDBTB",
-        "name": "遗失的比特币",
-        "image": "https://pic1.imgdb.cn/i/035GMmcbhwJ9JPR3FhTTJS.jpg",
-        "thunderLink": "https://pan.xunlei.com/s/VP8VZpvg-j8dT8Y9Pbvo2OF8A1?pwd=tt96#",
-        "quarkLink": "https://pan.quark.cn/s/d2fcc7f2b001",
-        "description": "一款以巨型废品场为舞台的挖掘与自动化游戏。",
-        "category": "模拟",
-        "size": "711MB",
+        "id": "MWAYZZ",
+        "name": "漫威暗夜之子",
+        "image": "https://pic1.imgdb.cn/i/035LMDRtv2iXUNs2qLWnwM.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP9m-5Q6exwjUZUwcyGyWnrrA1?pwd=9nra#",
+        "quarkLink": "",
+        "description": "像超级英雄一样战斗和思考，对抗漫威宇宙的黑暗角落。",
+        "category": "角色扮演",
+        "size": "44GB",
         "rating": 8.3
+      },
+      {
+        "id": "QCHX",
+        "name": "球场焕新",
+        "image": "https://pic1.imgdb.cn/i/035LMDRwqXqUtag1qqt6ZA.jpg",
+        "thunderLink": "https://pan.xunlei.com/s/VP9lyUBYxcbW-Bx0u-u-ryxPA1?pwd=9zq7#",
+        "quarkLink": "",
+        "description": "一款增量修复游戏，让巨大的体育场重现昔日荣光。",
+        "category": "模拟",
+        "size": "302.8MB",
+        "rating": 7.6
       }
     ]
   },
@@ -122,42 +56,137 @@
     "type": "acg",
     "games": [
       {
-        "id": 672,
-        "titleCn": "夏日聚集地-与辣妹们共度的秘密放学",
-        "titleEn": "夏のたまり場 – ギャルたちと過ごす秘密の放課後 –",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LMXKHDF1.webp",
-        "tags": [
-          "Unity",
-          "多半好评",
-          "3.26"
-        ],
-        "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LMXKHDF2.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LMXKHDF3.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LMXKHDF4.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LMXKHDF5.webp"
-        ],
-        "quarkLink": "",
-        "thunderLink": "https://pan.xunlei.com/s/VP997HWOOltj1aoEb6-I1kQVA1?pwd=s3pz#"
-      },
-      {
-        "id": 673,
-        "titleCn": "INWATCH ―奴隶招聘网站―",
-        "titleEn": "INWATCH ―奴○採用サイト―",
-        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/INWWSS1.webp",
+        "id": 674,
+        "titleCn": "甜蜜谎言",
+        "titleEn": "Sugar Lies",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SL21.webp",
         "tags": [
           "视觉小说",
-          "多半好评",
-          "5.48GB"
+          "好评",
+          "2.12GB"
         ],
         "previewImages": [
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/INWWSS2.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/INWWSS3.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/INWWSS4.webp",
-          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/INWWSS5.webp"
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SL22.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SL23.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SL24.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SL25.webp"
         ],
         "quarkLink": "",
-        "thunderLink": "https://pan.xunlei.com/s/VP9EAgBIi0ti8cQ5xG8XXUNTA1?pwd=bdu7#"
+        "thunderLink": "https://pan.xunlei.com/s/VP9ZPFfMds0hQyifAWdcc9jRA1?pwd=f32a#"
+      },
+      {
+        "id": 675,
+        "titleCn": "欲情岛村 : 发情的丰满人妻们",
+        "titleEn": "Lust Island Village : Horny Waifus",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LIVHW1.webp",
+        "tags": [
+          "其它",
+          "多半好评",
+          "4.48GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LIVHW2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LIVHW3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LIVHW4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LIVHW5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP9ZQ88Eds0hQyifAWdccm2gA1?pwd=8ir5#"
+      },
+      {
+        "id": 676,
+        "titleCn": "办公室的窥视",
+        "titleEn": "Peeping Office Worker",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/POW1.webp",
+        "tags": [
+          "视觉小说",
+          "特别好评",
+          "1.96GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/POW2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/POW3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/POW4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/POW5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP9ZQz4hwa0oTYIZ9yz3kCEQA1?pwd=q6r5#"
+      },
+      {
+        "id": 677,
+        "titleCn": "末班列车上的诱惑",
+        "titleEn": "Last Train Temptation",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LTT1.webp",
+        "tags": [
+          "视觉小说",
+          "特别好评",
+          "201MB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LTT2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LTT3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LTT4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/LTT5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP9ZVB7T044LR4oZjZKeFnHCA1?pwd=kz4f#"
+      },
+      {
+        "id": 678,
+        "titleCn": "我的可爱哑剧演员：无声的恋情",
+        "titleEn": "My Lovely Mime: Silent Affair",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MLMSA1.webp",
+        "tags": [
+          "视觉小说",
+          "好评",
+          "250MB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MLMSA2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MLMSA3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MLMSA4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MLMSA5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP9ZWhn814g0U1b5nr6anJo2A1?pwd=k8vv#"
+      },
+      {
+        "id": 679,
+        "titleCn": "～调教女鬼～ 净化巨乳地缚灵",
+        "titleEn": "How to Train Your Spirit: The Exorcism of a Busty Ghost",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTTYSTEOABG1.webp",
+        "tags": [
+          "视觉小说",
+          "特别好评",
+          "839MB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTTYSTEOABG2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTTYSTEOABG3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTTYSTEOABG4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTTYSTEOABG5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP9ZYBkeUBYxiSzP8isj10VCA1?pwd=i65a#"
+      },
+      {
+        "id": 680,
+        "titleCn": "来自昏暗的时间尽头",
+        "titleEn": "ほのぐらきときのはてより",
+        "coverImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTHOK1.webp",
+        "tags": [
+          "视觉小说",
+          "特别好评",
+          "1.42 GB"
+        ],
+        "previewImages": [
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTHOK2.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTHOK3.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTHOK4.webp",
+          "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/HTHOK5.webp"
+        ],
+        "quarkLink": "",
+        "thunderLink": "https://pan.xunlei.com/s/VP9m4MMThaK2tOHMSCnzj2zsA1?pwd=z7j3#"
       }
     ]
   },
